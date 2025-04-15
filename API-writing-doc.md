@@ -1,6 +1,6 @@
 Welcome to the API wiki!THis is technical writing portfolio.
 
-## Introdcution
+## Introduction 
  ->what is this API, its use, for whome, expect from API.
 
 ## How to connect?
@@ -22,7 +22,7 @@ YOu can use the balance requst to find out the what the amount available on a cr
 perform GET operation
 `Endpoint: {{baseUrl}}/v1/balance`
 
-Response (explain what response will return)
+#### Response (explain what response will return)
 Response code `200: OK`
 `{
     "object": "balance",
@@ -46,3 +46,7 @@ Response code `200: OK`
         }
     ]
 }`
+
+#### Parameters
+
+parameter 1

@@ -21,3 +21,28 @@ YOu can use the balance requst to find out the what the amount available on a cr
 
 perform GET operation
 `Endpoint: {{baseUrl}}/v1/balance`
+
+Response (explain what response will return)
+Response code `200: OK`
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "gbp",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`

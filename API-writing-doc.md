@@ -1,0 +1,18 @@
+Welcome to the API wiki!THis is technical writing portfolio.
+
+## Introdcution
+ ->what is this API, its use, for whome, expect from API.
+
+## How to connect?
+-> steps base url, login to account
+## How to authenticate?
+API key, authentication support types. examples
+
+## what request and response user can expect
+
+## functionality
+what you ca do with this particular API
+
+As developer, you can:......check balance
+functionality description...
+

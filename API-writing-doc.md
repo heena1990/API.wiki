@@ -20,4 +20,4 @@ functionality description...
 YOu can use the balance requst to find out the what the amount available on a credit card.
 
 perform GET operation
-`**Endpoint: {{baseUrl}}/v1/balance**`
+`Endpoint: {{baseUrl}}/v1/balance`

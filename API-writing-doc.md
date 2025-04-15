@@ -16,3 +16,8 @@ what you ca do with this particular API
 As developer, you can:......check balance
 functionality description...
 
+### Balance
+YOu can use the balance requst to find out the what the amount available on a credit card.
+
+perform GET operation
+`**Endpoint: {{baseUrl}}/v1/balance**`

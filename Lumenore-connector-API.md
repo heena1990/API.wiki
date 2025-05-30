@@ -41,11 +41,17 @@ Content-Type: application/json
 `Request Body:
 {
   "connector_name": "MySQL Connector",
+
   "connector_type": "mysql",
+
   "host": "db.example.com",
+
   "port": 3306,
+
   "database": "sales_db",
+
   "username": "db_user",
+
   "password": "secure_password"
 }`
 

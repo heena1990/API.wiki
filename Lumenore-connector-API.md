@@ -38,7 +38,7 @@ Content-Type: application/json
 `}`
 
 #### Response
-`Request Body:
+Request Body:
 `{`
   `"connector_name": "MySQL Connector",`
 

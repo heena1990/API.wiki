@@ -39,21 +39,21 @@ Content-Type: application/json
 
 #### Response
 `Request Body:
-{
-  "connector_name": "MySQL Connector",
+`{`
+  `"connector_name": "MySQL Connector",`
 
-  "connector_type": "mysql",
+  `"connector_type": "mysql",`
 
-  "host": "db.example.com",
+  `"host": "db.example.com",`
 
-  "port": 3306,
+ ` "port": 3306,`
 
-  "database": "sales_db",
+ ` "database": "sales_db",`
 
-  "username": "db_user",
+ ` "username": "db_user",`
 
-  "password": "secure_password"
-}`
+ ` "password": "secure_password"`
+`}`
 
 ***
 
